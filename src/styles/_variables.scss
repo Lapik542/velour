@@ -1,0 +1,106 @@
+// Colors — from design-tokens.json
+$color-primary:                  #1a1a1a;
+$color-primary-alt:              #2a2a2a;
+$color-secondary:                #f7f5f2;
+$color-background:               #ffffff;
+$color-background-warm:          #f7f5f2;
+$color-background-subtle:        #fafaf8;
+$color-background-hero-right:    #e8e3db;
+$color-background-dark:          #1a1a1a;
+$color-text:                     #1a1a1a;
+$color-text-muted:               #666666;
+$color-text-light:               #888888;
+$color-text-lighter:             #aaaaaa;
+$color-text-white:               #ffffff;
+$color-text-dimmed:              #777777;
+$color-text-placeholder:         #555555;
+$color-accent:                   #c8a96e;
+$color-accent-text:              #c8a96e;
+$color-border:                   #f0f0f0;
+$color-border-dark:              #333333;
+$color-border-footer:            #e8e8e8;
+$color-badge-new-bg:             #1a1a1a;
+$color-badge-sale-bg:            #c0392b;
+$color-badge-text:               #ffffff;
+$color-star:                     #c8a96e;
+$color-error:                    #c0392b;
+$color-category-women-bg:        #f0edfb;
+$color-category-men-bg:          #e6f1fb;
+$color-category-kids-bg:         #fdf3e3;
+$color-category-sale-bg:         #fdeaea;
+$color-product-blazer-bg:        #e1f5ee;
+$color-product-dress-bg:         #f0edfb;
+$color-product-hoodie-bg:        #fdf3e3;
+$color-product-trousers-bg:      #fbeaf0;
+$color-product-jacket-bg:        #e6f1fb;
+$color-product-skirt-bg:         #eaf3de;
+$color-product-vest-bg:          #faece7;
+$color-product-sweater-bg:       #f1efe8;
+$color-avatar-jm-bg:             #f0edfb;
+$color-avatar-jm-text:           #5c4fb7;
+$color-avatar-tr-bg:             #e1f5ee;
+$color-avatar-tr-text:           #0f6e56;
+$color-avatar-dk-bg:             #fdf3e3;
+$color-avatar-dk-text:           #8a5c0b;
+$color-newsletter-input-bg:      #2a2a2a;
+$color-newsletter-btn-bg:        #c8a96e;
+$color-newsletter-btn-text:      #1a1a1a;
+$color-price-original:           #bbbbbb;
+$color-card-tooltip-shadow:      rgba(0,0,0,0.08);
+
+// Typography
+$font-base:          Arial, sans-serif;
+$font-size-xs:       0.75rem;    // 12px
+$font-size-sm:       0.875rem;   // 14px
+$font-size-md:       1rem;       // 16px
+$font-size-lg:       1.125rem;   // 18px
+$font-size-xl:       1.25rem;    // 20px
+$font-size-2xl:      1.5rem;     // 24px
+$font-size-3xl:      2rem;       // 32px
+$font-size-4xl:      2.5rem;     // 40px
+$font-size-5xl:      3.5rem;     // 56px
+
+// Spacing — from design-tokens.json
+$spacing-xs:   4px;
+$spacing-sm:   8px;
+$spacing-md:   12px;
+$spacing-lg:   16px;
+$spacing-xl:   22px;
+$spacing-2xl:  24px;
+$spacing-3xl:  40px;
+$spacing-4xl:  48px;
+$spacing-5xl:  56px;
+$spacing-6xl:  64px;
+$spacing-7xl:  72px;
+$spacing-8xl:  96px;
+
+// Border Radius — from design-tokens.json
+$radius-sm:   6px;
+$radius-md:   8px;
+$radius-lg:   12px;
+$radius-xl:   14px;
+$radius-2xl:  18px;
+$radius-full: 9999px;
+
+// Shadows — from design-tokens.json
+$shadow-hero-tooltip: 0px 4px 20px 0px rgba(0,0,0,0.08);
+$shadow-card:         0 1px 4px rgba(0,0,0,0.06);
+$shadow-md:           0 4px 16px rgba(0,0,0,0.10);
+$shadow-lg:           0 8px 32px rgba(0,0,0,0.12);
+
+// Transitions
+$transition-base: color 0.2s ease, background-color 0.2s ease, border-color 0.2s ease, box-shadow 0.2s ease, transform 0.2s ease, opacity 0.2s ease;
+$transition-slow: color 0.35s ease, background-color 0.35s ease, border-color 0.35s ease, box-shadow 0.35s ease, transform 0.35s ease, opacity 0.35s ease;
+
+// Breakpoints — from design-tokens.json
+$breakpoint-xs:   320px;
+$breakpoint-sm:   768px;
+$breakpoint-md:   1024px;
+$breakpoint-lg:   1280px;
+$breakpoint-xl:   1440px;
+$breakpoint-2xl:  1920px;
+
+// Container
+$container-max:          1920px;
+$container-pad-mobile:   16px;
+$container-pad-tablet:   32px;

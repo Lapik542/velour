@@ -1,0 +1,642 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- Font preconnect — placed as early as possible to reduce FCP -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+  <title>VÉLOUR — Premium American Fashion | Free Shipping Over $75</title>
+  <meta name="description" content="Discover VÉLOUR — premium American fashion from everyday essentials to bold statement pieces. Free shipping on orders over $75. Free returns. Shop women's, men's &amp; kids' styles.">
+  <meta name="keywords" content="premium fashion, American fashion, women's clothing, men's clothing, kids fashion, linen blazer, midi dress, free shipping, free returns">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://LIVE_DOMAIN/">
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="VÉLOUR — Premium American Fashion | Free Shipping Over $75">
+  <meta property="og:description" content="Discover VÉLOUR — premium American fashion from everyday essentials to bold statement pieces. Free shipping on orders over $75. Free returns.">
+  <meta property="og:image" content="https://LIVE_DOMAIN/assets/og-image.jpg">
+  <meta property="og:url" content="https://LIVE_DOMAIN/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="VÉLOUR">
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="VÉLOUR — Premium American Fashion | Free Shipping Over $75">
+  <meta name="twitter:description" content="Discover VÉLOUR — premium American fashion from everyday essentials to bold statement pieces. Free shipping on orders over $75. Free returns.">
+  <meta name="twitter:image" content="https://LIVE_DOMAIN/assets/og-image.jpg">
+
+  <!-- Schema.org JSON-LD -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebSite",
+    "name": "VÉLOUR",
+    "url": "https://LIVE_DOMAIN"
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "ClothingStore",
+    "name": "VÉLOUR",
+    "url": "https://LIVE_DOMAIN",
+    "description": "Premium American fashion delivered to your door. Free returns on every order. Free shipping over $75.",
+    "priceRange": "$$"
+  }
+  </script>
+
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <script type="module" src="/src/main.js"></script>
+
+  <style>
+    .sr-only {
+      position: absolute;
+      width: 1px;
+      height: 1px;
+      padding: 0;
+      margin: -1px;
+      overflow: hidden;
+      clip: rect(0,0,0,0);
+      white-space: nowrap;
+      border: 0;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- ─── Navigation ─────────────────────────────────────────────────────── -->
+  <header>
+    <nav class="nav" aria-label="Main navigation">
+      <a href="/" class="nav__logo" aria-label="VÉLOUR homepage">VÉLOUR</a>
+
+      <ul class="nav__links" id="nav-links" aria-label="Main menu">
+        <li><a href="#" class="nav__link">Women</a></li>
+        <li><a href="#" class="nav__link">Men</a></li>
+        <li><a href="#" class="nav__link">Kids</a></li>
+        <li><a href="#" class="nav__link">New Arrivals</a></li>
+        <li><a href="#" class="nav__link">Sale</a></li>
+        <li><a href="#" class="nav__link">Lookbook</a></li>
+      </ul>
+
+      <div class="nav__actions">
+        <span class="nav__action-icon" role="button" aria-label="Search" tabindex="0">🔍</span>
+        <a href="#" class="nav__action-link" aria-label="Wishlist">♡ Wishlist</a>
+        <a href="#" class="nav__action-link" aria-label="Cart">🛒 Cart (<span class="nav__cart-count" aria-live="polite">0</span>)</a>
+        <button class="btn-sign-in" type="button">Sign In</button>
+      </div>
+
+      <button class="nav__hamburger" id="nav-hamburger" aria-label="Toggle navigation" aria-expanded="false" aria-controls="nav-links" type="button">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </nav>
+  </header>
+
+  <main>
+
+    <!-- ─── Hero ───────────────────────────────────────────────────────────── -->
+    <section class="hero" aria-label="Hero — Style that moves with you">
+      <div class="hero__left">
+        <p class="hero__eyebrow">Spring / Summer 2025</p>
+        <h1 class="hero__heading">Style that moves with <span class="hero__heading-accent">you.</span></h1>
+        <p class="hero__body">Discover premium American fashion — from everyday essentials to bold statement pieces. Free shipping on orders over $75.</p>
+        <div class="hero__buttons">
+          <a href="#" class="btn-primary">Shop Now</a>
+          <a href="#" class="btn-outline">View Lookbook</a>
+        </div>
+      </div>
+
+      <div class="hero__right">
+        <img
+          src="/src/assets/icons/hero-mannequin.svg"
+          alt="VÉLOUR fashion mannequin illustration — Spring Summer 2025 collection"
+          width="220"
+          height="340"
+          class="hero__illustration"
+          loading="eager"
+          fetchpriority="high"
+        >
+
+        <div class="hero__tooltip" aria-hidden="true">
+          <span class="hero__tooltip-subtitle">This season</span>
+          <span class="hero__tooltip-number">500+ styles</span>
+        </div>
+
+        <div class="hero__badge" aria-hidden="true">
+          <span class="hero__badge-text">Free Returns · 2-Day Shipping</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ─── Marquee ─────────────────────────────────────────────────────────── -->
+    <section class="marquee" aria-label="Store highlights ticker" aria-hidden="true">
+      <div class="marquee__track" id="marquee-track">
+        <!-- First set -->
+        <span class="marquee__item marquee__item--text">New Arrivals</span>
+        <span class="marquee__item marquee__item--divider">✦</span>
+        <span class="marquee__item marquee__item--text">Free Shipping Over $75</span>
+        <span class="marquee__item marquee__item--divider">✦</span>
+        <span class="marquee__item marquee__item--text">Spring Collection 2025</span>
+        <span class="marquee__item marquee__item--divider">✦</span>
+        <span class="marquee__item marquee__item--text">Up to 60% Off Sale</span>
+        <span class="marquee__item marquee__item--divider">✦</span>
+        <span class="marquee__item marquee__item--text">Sustainable Fashion</span>
+        <span class="marquee__item marquee__item--divider">✦</span>
+        <!-- Duplicate set for seamless loop -->
+        <span class="marquee__item marquee__item--text">New Arrivals</span>
+        <span class="marquee__item marquee__item--divider">✦</span>
+        <span class="marquee__item marquee__item--text">Free Shipping Over $75</span>
+        <span class="marquee__item marquee__item--divider">✦</span>
+        <span class="marquee__item marquee__item--text">Spring Collection 2025</span>
+        <span class="marquee__item marquee__item--divider">✦</span>
+        <span class="marquee__item marquee__item--text">Up to 60% Off Sale</span>
+        <span class="marquee__item marquee__item--divider">✦</span>
+        <span class="marquee__item marquee__item--text">Sustainable Fashion</span>
+        <span class="marquee__item marquee__item--divider">✦</span>
+      </div>
+    </section>
+
+    <!-- ─── Features ───────────────────────────────────────────────────────── -->
+    <section class="features" aria-labelledby="features-heading">
+      <h2 class="sr-only" id="features-heading">Why shop with us</h2>
+      <div class="features__grid">
+        <article class="features__item" data-reveal>
+          <span class="features__icon" aria-hidden="true">🚚</span>
+          <h3 class="features__heading">Free Shipping</h3>
+          <p class="features__body">On all orders over $75. Fast 2-day delivery available.</p>
+        </article>
+        <article class="features__item" data-reveal>
+          <span class="features__icon" aria-hidden="true">↩️</span>
+          <h3 class="features__heading">Free Returns</h3>
+          <p class="features__body">Not happy? Return within 30 days, no questions asked.</p>
+        </article>
+        <article class="features__item" data-reveal>
+          <span class="features__icon" aria-hidden="true">🔒</span>
+          <h3 class="features__heading">Secure Payment</h3>
+          <p class="features__body">Your data is always protected with SSL encryption.</p>
+        </article>
+        <article class="features__item" data-reveal>
+          <span class="features__icon" aria-hidden="true">🌿</span>
+          <h3 class="features__heading">Sustainable</h3>
+          <p class="features__body">Ethically sourced materials and eco-friendly packaging.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- ─── Categories ─────────────────────────────────────────────────────── -->
+    <section class="categories" aria-labelledby="categories-heading">
+      <header class="categories__header">
+        <p class="categories__eyebrow">Browse by category</p>
+        <h2 class="categories__heading" id="categories-heading">Shop the collection</h2>
+      </header>
+
+      <ul class="categories__grid">
+        <li>
+          <article class="category-card" data-reveal>
+            <div class="category-card__image-area" style="background: #f0edfb; width: 100%; height: 180px;" aria-hidden="true">
+              <span style="font-size: 48px;">👗</span>
+            </div>
+            <div class="category-card__info">
+              <h3 class="category-card__label">Women</h3>
+              <p class="category-card__count">1,240 items</p>
+            </div>
+          </article>
+        </li>
+        <li>
+          <article class="category-card" data-reveal>
+            <div class="category-card__image-area" style="background: #e6f1fb; width: 100%; height: 180px;" aria-hidden="true">
+              <span style="font-size: 48px;">👔</span>
+            </div>
+            <div class="category-card__info">
+              <h3 class="category-card__label">Men</h3>
+              <p class="category-card__count">980 items</p>
+            </div>
+          </article>
+        </li>
+        <li>
+          <article class="category-card" data-reveal>
+            <div class="category-card__image-area" style="background: #fdf3e3; width: 100%; height: 180px;" aria-hidden="true">
+              <span style="font-size: 48px;">🧒</span>
+            </div>
+            <div class="category-card__info">
+              <h3 class="category-card__label">Kids</h3>
+              <p class="category-card__count">640 items</p>
+            </div>
+          </article>
+        </li>
+        <li>
+          <article class="category-card" data-reveal>
+            <div class="category-card__image-area" style="background: #fdeaea; width: 100%; height: 180px;" aria-hidden="true">
+              <span style="font-size: 48px;">🏷️</span>
+            </div>
+            <div class="category-card__info">
+              <h3 class="category-card__label">Sale</h3>
+              <p class="category-card__count">Up to 60% off</p>
+            </div>
+          </article>
+        </li>
+      </ul>
+    </section>
+
+    <!-- ─── Products ───────────────────────────────────────────────────────── -->
+    <section class="products" aria-labelledby="products-heading">
+      <header class="products__header">
+        <p class="products__eyebrow">Trending now</p>
+        <h2 class="products__heading" id="products-heading">New arrivals</h2>
+      </header>
+
+      <ul class="products__grid">
+
+        <!-- Linen Blazer -->
+        <li>
+          <article class="product-card" data-reveal>
+            <div class="product-card__image-area" style="background: #e1f5ee; width: 100%; height: 210px;">
+              <span class="product-card__badge" style="background: #1a1a1a;">New</span>
+              <img
+                src="/src/assets/icons/linen-blazer.svg"
+                alt="Linen Blazer by Vélour"
+                width="70"
+                height="90"
+                loading="lazy"
+              >
+            </div>
+            <div class="product-card__body">
+              <span class="product-card__brand">Vélour</span>
+              <h3 class="product-card__name">Linen Blazer</h3>
+              <div class="product-card__price-row">
+                <span class="product-card__price">$149</span>
+              </div>
+              <button class="btn-add-to-cart" type="button">Add to Cart</button>
+            </div>
+          </article>
+        </li>
+
+        <!-- Midi Slip Dress -->
+        <li>
+          <article class="product-card" data-reveal>
+            <div class="product-card__image-area" style="background: #f0edfb; width: 100%; height: 210px;">
+              <span class="product-card__badge" style="background: #1a1a1a;">New</span>
+              <img
+                src="/src/assets/icons/midi-slip-dress.svg"
+                alt="Midi Slip Dress by Vélour"
+                width="55"
+                height="90"
+                loading="lazy"
+              >
+            </div>
+            <div class="product-card__body">
+              <span class="product-card__brand">Vélour</span>
+              <h3 class="product-card__name">Midi Slip Dress</h3>
+              <div class="product-card__price-row">
+                <span class="product-card__price">$98</span>
+              </div>
+              <button class="btn-add-to-cart" type="button">Add to Cart</button>
+            </div>
+          </article>
+        </li>
+
+        <!-- Oversized Hoodie -->
+        <li>
+          <article class="product-card" data-reveal>
+            <div class="product-card__image-area" style="background: #fdf3e3; width: 100%; height: 210px;">
+              <span class="product-card__badge" style="background: #c0392b;">−40%</span>
+              <img
+                src="/src/assets/icons/oversized-hoodie.svg"
+                alt="Oversized Hoodie by Vélour"
+                width="70"
+                height="80"
+                loading="lazy"
+              >
+            </div>
+            <div class="product-card__body">
+              <span class="product-card__brand">Vélour</span>
+              <h3 class="product-card__name">Oversized Hoodie</h3>
+              <div class="product-card__price-row">
+                <span class="product-card__price">$54</span>
+                <span class="product-card__price-original">$89</span>
+              </div>
+              <button class="btn-add-to-cart" type="button">Add to Cart</button>
+            </div>
+          </article>
+        </li>
+
+        <!-- Cargo Trousers -->
+        <li>
+          <article class="product-card" data-reveal>
+            <div class="product-card__image-area" style="background: #fbeaf0; width: 100%; height: 210px;">
+              <img
+                src="/src/assets/icons/cargo-trousers.svg"
+                alt="Cargo Trousers by Vélour"
+                width="60"
+                height="85"
+                loading="lazy"
+              >
+            </div>
+            <div class="product-card__body">
+              <span class="product-card__brand">Vélour</span>
+              <h3 class="product-card__name">Cargo Trousers</h3>
+              <div class="product-card__price-row">
+                <span class="product-card__price">$79</span>
+              </div>
+              <button class="btn-add-to-cart" type="button">Add to Cart</button>
+            </div>
+          </article>
+        </li>
+
+        <!-- Denim Jacket -->
+        <li>
+          <article class="product-card" data-reveal>
+            <div class="product-card__image-area" style="background: #e6f1fb; width: 100%; height: 210px;">
+              <span class="product-card__badge" style="background: #1a1a1a;">New</span>
+              <img
+                src="/src/assets/icons/denim-jacket.svg"
+                alt="Denim Jacket by Vélour"
+                width="72"
+                height="78"
+                loading="lazy"
+              >
+            </div>
+            <div class="product-card__body">
+              <span class="product-card__brand">Vélour</span>
+              <h3 class="product-card__name">Denim Jacket</h3>
+              <div class="product-card__price-row">
+                <span class="product-card__price">$129</span>
+              </div>
+              <button class="btn-add-to-cart" type="button">Add to Cart</button>
+            </div>
+          </article>
+        </li>
+
+        <!-- Maxi Skirt -->
+        <li>
+          <article class="product-card" data-reveal>
+            <div class="product-card__image-area" style="background: #eaf3de; width: 100%; height: 210px;">
+              <img
+                src="/src/assets/icons/maxi-skirt.svg"
+                alt="Maxi Skirt by Vélour"
+                width="52"
+                height="88"
+                loading="lazy"
+              >
+            </div>
+            <div class="product-card__body">
+              <span class="product-card__brand">Vélour</span>
+              <h3 class="product-card__name">Maxi Skirt</h3>
+              <div class="product-card__price-row">
+                <span class="product-card__price">$64</span>
+              </div>
+              <button class="btn-add-to-cart" type="button">Add to Cart</button>
+            </div>
+          </article>
+        </li>
+
+        <!-- Puffer Vest -->
+        <li>
+          <article class="product-card" data-reveal>
+            <div class="product-card__image-area" style="background: #faece7; width: 100%; height: 210px;">
+              <span class="product-card__badge" style="background: #c0392b;">−25%</span>
+              <img
+                src="/src/assets/icons/puffer-vest.svg"
+                alt="Puffer Vest by Vélour"
+                width="68"
+                height="78"
+                loading="lazy"
+              >
+            </div>
+            <div class="product-card__body">
+              <span class="product-card__brand">Vélour</span>
+              <h3 class="product-card__name">Puffer Vest</h3>
+              <div class="product-card__price-row">
+                <span class="product-card__price">$89</span>
+                <span class="product-card__price-original">$119</span>
+              </div>
+              <button class="btn-add-to-cart" type="button">Add to Cart</button>
+            </div>
+          </article>
+        </li>
+
+        <!-- Knit Sweater -->
+        <li>
+          <article class="product-card" data-reveal>
+            <div class="product-card__image-area" style="background: #f1efe8; width: 100%; height: 210px;">
+              <img
+                src="/src/assets/icons/knit-sweater.svg"
+                alt="Knit Sweater by Vélour"
+                width="65"
+                height="75"
+                loading="lazy"
+              >
+            </div>
+            <div class="product-card__body">
+              <span class="product-card__brand">Vélour</span>
+              <h3 class="product-card__name">Knit Sweater</h3>
+              <div class="product-card__price-row">
+                <span class="product-card__price">$85</span>
+              </div>
+              <button class="btn-add-to-cart" type="button">Add to Cart</button>
+            </div>
+          </article>
+        </li>
+
+      </ul>
+
+      <div class="products__footer">
+        <a href="#" class="btn-view-all">View All Products</a>
+      </div>
+    </section>
+
+    <!-- ─── Promo Banner ───────────────────────────────────────────────────── -->
+    <div class="promo-wrapper">
+      <section class="promo-banner" aria-labelledby="promo-heading" data-reveal>
+        <div class="promo-banner__left">
+          <h2 class="promo-banner__heading" id="promo-heading">Fashion that fits America.</h2>
+          <p class="promo-banner__body">From New York runways to California beaches — style for every occasion and every body.</p>
+          <a href="#" class="btn-shop-the-look">Shop the Look</a>
+        </div>
+
+        <div class="promo-banner__right" role="list" aria-label="Store statistics">
+          <div class="promo-stat" role="listitem">
+            <span class="promo-stat__number">50K+</span>
+            <span class="promo-stat__label">Happy customers</span>
+          </div>
+          <div class="promo-stat" role="listitem">
+            <span class="promo-stat__number">2,800+</span>
+            <span class="promo-stat__label">Styles available</span>
+          </div>
+          <div class="promo-stat" role="listitem">
+            <span class="promo-stat__number">4.9★</span>
+            <span class="promo-stat__label">Average rating</span>
+          </div>
+          <div class="promo-stat" role="listitem">
+            <span class="promo-stat__number">48h</span>
+            <span class="promo-stat__label">Fast delivery</span>
+          </div>
+        </div>
+      </section>
+    </div>
+
+    <!-- ─── Testimonials ───────────────────────────────────────────────────── -->
+    <section class="testimonials" aria-labelledby="testimonials-heading">
+      <header>
+        <p class="testimonials__eyebrow">What people say</p>
+        <h2 class="testimonials__heading" id="testimonials-heading">Customer reviews</h2>
+      </header>
+
+      <ul class="testimonials__grid">
+
+        <!-- Review 1 -->
+        <li>
+          <div class="testimonial-card" data-reveal>
+            <div role="img" aria-label="5 out of 5 stars" class="testimonial-card__stars"><span aria-hidden="true">★★★★★</span></div>
+            <blockquote class="testimonial-card__text">
+              "The quality is incredible. I ordered the linen blazer and it arrived in two days — fits perfectly and the fabric is so luxurious. Will be ordering more!"
+            </blockquote>
+            <div class="testimonial-card__author">
+              <div class="testimonial-card__avatar" style="background: #f0edfb; color: #5c4fb7;" aria-hidden="true">JM</div>
+              <div class="testimonial-card__info">
+                <span class="testimonial-card__name">Jessica M.</span>
+                <span class="testimonial-card__location">New York, NY</span>
+              </div>
+            </div>
+          </div>
+        </li>
+
+        <!-- Review 2 -->
+        <li>
+          <div class="testimonial-card" data-reveal>
+            <div role="img" aria-label="5 out of 5 stars" class="testimonial-card__stars"><span aria-hidden="true">★★★★★</span></div>
+            <blockquote class="testimonial-card__text">
+              "Finally a brand that understands modern fashion. The midi dress is my new go-to for work and weekends. Sizing is true to fit — no surprises!"
+            </blockquote>
+            <div class="testimonial-card__author">
+              <div class="testimonial-card__avatar" style="background: #e1f5ee; color: #0f6e56;" aria-hidden="true">TR</div>
+              <div class="testimonial-card__info">
+                <span class="testimonial-card__name">Taylor R.</span>
+                <span class="testimonial-card__location">Austin, TX</span>
+              </div>
+            </div>
+          </div>
+        </li>
+
+        <!-- Review 3 -->
+        <li>
+          <div class="testimonial-card" data-reveal>
+            <div role="img" aria-label="5 out of 5 stars" class="testimonial-card__stars"><span aria-hidden="true">★★★★★</span></div>
+            <blockquote class="testimonial-card__text">
+              "Best online shopping experience I've had. Returns are hassle-free and the customer service was so helpful. My whole wardrobe is Vélour now."
+            </blockquote>
+            <div class="testimonial-card__author">
+              <div class="testimonial-card__avatar" style="background: #fdf3e3; color: #8a5c0b;" aria-hidden="true">DK</div>
+              <div class="testimonial-card__info">
+                <span class="testimonial-card__name">David K.</span>
+                <span class="testimonial-card__location">Los Angeles, CA</span>
+              </div>
+            </div>
+          </div>
+        </li>
+
+      </ul>
+    </section>
+
+    <!-- ─── Newsletter ─────────────────────────────────────────────────────── -->
+    <div class="newsletter-wrapper">
+      <section class="newsletter" aria-labelledby="newsletter-heading" data-reveal>
+        <h2 class="newsletter__heading" id="newsletter-heading">Get 15% off your first order</h2>
+        <p class="newsletter__body">Subscribe to our newsletter and be the first to know about new arrivals and exclusive offers.</p>
+        <form class="newsletter__form" id="newsletter-form" novalidate>
+          <label for="newsletter-email" class="sr-only">Email address</label>
+          <input
+            type="email"
+            id="newsletter-email"
+            name="email"
+            class="newsletter__input"
+            placeholder="Enter your email address"
+            autocomplete="email"
+            required
+          >
+          <button type="submit" class="btn-newsletter">Subscribe →</button>
+        </form>
+        <p class="newsletter__success" id="newsletter-success" aria-live="polite">Thank you! Check your inbox for your 15% discount code.</p>
+      </section>
+    </div>
+
+  </main>
+
+  <!-- ─── Footer ─────────────────────────────────────────────────────────── -->
+  <footer class="footer">
+    <div class="footer__grid">
+
+      <!-- Brand column -->
+      <div class="footer__brand">
+        <a href="/" class="footer__logo" aria-label="VÉLOUR homepage">VÉLOUR</a>
+        <p class="footer__description">Premium American fashion delivered to your door. Free returns on every order. Free shipping over $75.</p>
+        <nav class="footer__socials" aria-label="Social media links">
+          <a href="#" class="footer__social-link" aria-label="Follow VÉLOUR on Instagram">📸</a>
+          <a href="#" class="footer__social-link" aria-label="Follow VÉLOUR on X (Twitter)">𝕏</a>
+          <a href="#" class="footer__social-link" aria-label="Follow VÉLOUR on Facebook">📘</a>
+          <a href="#" class="footer__social-link" aria-label="Follow VÉLOUR on YouTube">▶️</a>
+        </nav>
+      </div>
+
+      <!-- Shop column -->
+      <div>
+        <h3 class="footer__col-heading">Shop</h3>
+        <ul class="footer__links">
+          <li><a href="#" class="footer__link">Women's</a></li>
+          <li><a href="#" class="footer__link">Men's</a></li>
+          <li><a href="#" class="footer__link">Kids'</a></li>
+          <li><a href="#" class="footer__link">Sale</a></li>
+          <li><a href="#" class="footer__link">New Arrivals</a></li>
+          <li><a href="#" class="footer__link">Lookbook</a></li>
+        </ul>
+      </div>
+
+      <!-- Customer Care column -->
+      <div>
+        <h3 class="footer__col-heading">Customer Care</h3>
+        <ul class="footer__links">
+          <li><a href="#" class="footer__link">Size Guide</a></li>
+          <li><a href="#" class="footer__link">Shipping Info</a></li>
+          <li><a href="#" class="footer__link">Returns &amp; Exchanges</a></li>
+          <li><a href="#" class="footer__link">Track My Order</a></li>
+          <li><a href="#" class="footer__link">Contact Us</a></li>
+          <li><a href="#" class="footer__link">FAQ</a></li>
+        </ul>
+      </div>
+
+      <!-- Company column -->
+      <div>
+        <h3 class="footer__col-heading">Company</h3>
+        <ul class="footer__links">
+          <li><a href="#" class="footer__link">About Vélour</a></li>
+          <li><a href="#" class="footer__link">Sustainability</a></li>
+          <li><a href="#" class="footer__link">Careers</a></li>
+          <li><a href="#" class="footer__link">Press</a></li>
+          <li><a href="#" class="footer__link">Affiliates</a></li>
+          <li><a href="#" class="footer__link">Gift Cards</a></li>
+        </ul>
+      </div>
+
+    </div>
+
+    <div class="footer__bar">
+      <p class="footer__copyright">© 2025 Vélour Inc. All rights reserved.&nbsp;&nbsp;|&nbsp;&nbsp;Privacy Policy&nbsp;&nbsp;|&nbsp;&nbsp;Terms of Service</p>
+
+      <div class="footer__payments" role="region" aria-label="Accepted payment methods">
+        <span class="payment-badge">VISA</span>
+        <span class="payment-badge">MC</span>
+        <span class="payment-badge">AMEX</span>
+        <span class="payment-badge">PayPal</span>
+        <span class="payment-badge">Apple Pay</span>
+        <span class="payment-badge">Klarna</span>
+      </div>
+    </div>
+  </footer>
+
+
+</body>
+</html>

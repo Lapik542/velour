@@ -1,0 +1,64 @@
+@use 'variables' as *;
+
+h1 {
+  font-family: $font-base;
+  font-size: 45.8px;
+  font-weight: 700;
+  line-height: 52.9px;
+  letter-spacing: 0;
+  color: $color-text;
+
+  @media (max-width: $breakpoint-sm) {
+    font-size: 32px;
+    line-height: 38px;
+  }
+}
+
+h2 {
+  font-family: $font-base;
+  font-size: 28px;
+  font-weight: 700;
+  line-height: normal;
+  letter-spacing: 0;
+  color: $color-text;
+
+  @media (max-width: $breakpoint-sm) {
+    font-size: 22px;
+  }
+}
+
+h3 {
+  font-family: $font-base;
+  font-size: 15px;
+  font-weight: 700;
+  line-height: normal;
+  letter-spacing: 0;
+  color: $color-text;
+}
+
+h4 {
+  font-family: $font-base;
+  font-size: 14px;
+  font-weight: 700;
+  line-height: normal;
+  letter-spacing: 0;
+  color: $color-text;
+}
+
+p {
+  font-family: $font-base;
+  font-size: 15px;
+  font-weight: 400;
+  line-height: 1.6;
+  color: $color-text-muted;
+}
+
+.eyebrow {
+  font-family: $font-base;
+  font-size: 11px;
+  font-weight: 400;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+  color: $color-text-light;
+  line-height: normal;
+}
